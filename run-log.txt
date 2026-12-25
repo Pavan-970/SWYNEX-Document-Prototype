@@ -1,0 +1,29 @@
+SAMPLE-0001 voltage 42 60 NORMAL
+SAMPLE-0002 current 14 57 NORMAL
+SAMPLE-0003 temperature 71 56 ALARM
+SAMPLE-0004 voltage 87 48 ALARM
+SAMPLE-0005 temperature 17 48 NORMAL
+SAMPLE-0006 temperature 25 57 NORMAL
+SAMPLE-0007 temperature 82 59 ALARM
+SAMPLE-0008 current 59 42 ALARM
+SAMPLE-0009 voltage 73 50 ALARM
+SAMPLE-0010 current 22 40 NORMAL
+SAMPLE-0011 voltage 36 51 NORMAL
+SAMPLE-0012 voltage 74 57 ALARM
+SAMPLE-0013 current 9 57 NORMAL
+SAMPLE-0014 voltage 56 51 ALARM
+SAMPLE-0015 temperature 73 40 ALARM
+SAMPLE-0016 voltage 19 54 NORMAL
+SAMPLE-0017 temperature 6 41 NORMAL
+SAMPLE-0018 current 72 51 ALARM
+SAMPLE-0019 temperature 54 53 ALARM
+SAMPLE-0020 voltage 26 52 NORMAL
+SAMPLE-0021 temperature 92 52 ALARM
+SAMPLE-0022 current 35 50 NORMAL
+SAMPLE-0023 current 52 41 ALARM
+SAMPLE-0024 temperature 85 52 ALARM
+rows=24 alarm=13 normal=11 rejected=0 json_matches_csv=True
+--- validation (T02 and T03 are synthetic) ---
+T01 Normal input | expected: NORMAL | observed: NORMAL | PASS
+T02 Missing value | expected: REJECTED missing value | observed: REJECTED missing value | PASS
+T03 Value 150 outside 0-100 | expected: REJECTED out of range 0-100 | observed: REJECTED out of range 0-100 | PASS

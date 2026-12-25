@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,NORMAL,NORMAL,PASS,run-log.txt line T01
+T02,Missing value,REJECTED missing value,REJECTED missing value,PASS,run-log.txt line T02
+T03,Value 150 outside 0-100,REJECTED out of range 0-100,REJECTED out of range 0-100,PASS,run-log.txt line T03
